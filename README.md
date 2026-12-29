@@ -8,6 +8,7 @@ December 2026
 
 ![Research](https://img.shields.io/badge/Research-Preprint-blue)
 [![Paper](https://img.shields.io/badge/Full_Paper-PDF-red)](Tight_Bounds_Distributed_Dominating_Set.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25770861.svg)](https://doi.org/10.5281/zenodo.25770861)
 
 ## Overview
 
