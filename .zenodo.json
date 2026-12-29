@@ -1,0 +1,29 @@
+{
+  "title": "Tight Bounds for Distributed Dominating Set Approximation",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Ahadi, Arash",
+      "affiliation": "Tehran Institute for Advanced Studies (TeIAS), Khatam University, Tehran, Iran",
+      "orcid": "0009-0008-6637-8790"
+    },
+    {
+      "name": "Alipour, Sharareh",
+      "affiliation": "Tehran Institute for Advanced Studies (TeIAS), Khatam University, Tehran, Iran"
+    }
+  ],
+  "description": "We establish tight bounds on the randomized round complexity of approximating Minimum Dominating Set in the LOCAL model, below the logarithmic approximation threshold. Our results include optimal locality-approximation trade-offs, non-signaling lower bounds, global advice complexity, strong converse bounds, diameter-sensitive bounds, and improved leading constants using Ramanujan graphs.",
+  "keywords": [
+    "Minimum Dominating Set",
+    "Distributed Algorithms",
+    "LOCAL Model",
+    "Approximation Algorithms",
+    "Locality Lower Bounds",
+    "Non-signaling Algorithms",
+    "Advice Complexity",
+    "Ramanujan Graphs"
+  ],
+  "language": "eng",
+  "version": "1.0"
+}
